@@ -52,11 +52,11 @@ Resistance=0.5 ohm
 Vin = 220 Vrms at 50Hz (312 Vp)
 <img width="940" height="349" alt="image" src="https://github.com/user-attachments/assets/b2bb32b7-4bbf-4398-a2eb-a14853f5205a" />
 ## Simulation
-
+<img width="1392" height="471" alt="image" src="https://github.com/user-attachments/assets/b99541cb-c1b9-4b9b-a5ff-f1e63e03378a" />
 ## Output
-
+<img width="1901" height="889" alt="image" src="https://github.com/user-attachments/assets/0995ae0a-ee21-4187-92aa-f91c6af99c3f" />
 ## Result
-
+Thus the Half wave rectifier (Uncontrolled) is designed and simulated in MATLAB Simulink.
 
 
 
